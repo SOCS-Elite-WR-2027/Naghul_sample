@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d5913ca] - 2026-12-26 15:33:49 IST
+
+- **Progression**: `aef319e` --> `8324ea0` --> `d5913ca`
+- **Old Commit Hash**: `aef319e` (changelog commit: `8324ea0`)
+- **New Commit Hash**: `d5913ca`
+- **Timestamp (IST)**: `2026-12-26 15:33:49 IST`
+- **Commit Message**: `chore: add all 12 Windows keylogger session logs`
+
+### Progression Summary
+Copied all 12 Windows keylogger session logs (45,124 bytes total, 2026-12-23 through 2026-12-24) into setup/keylogger/Windows/logs/.
+Updated .gitignore with !setup/keylogger/Windows/logs/*.log so the requested session logs are tracked while other *.log files remain ignored.
+Scanned all 12 logs before committing: no API tokens, emails, passwords, OTPs, payment terms, or 10-12 digit phone numbers were found.
+Preserved all existing project files, APKs, README.md, and compiled-binary ignores.
+
+### Keylogger Report
+All 12 logs from 2026-12-23__19-28-34.log through 2026-12-24__22-00-18.log are now stored in setup/keylogger/Windows/logs/.
+The newest file is 2026-12-24__22-00-18.log (3,063 bytes, modified 2026-12-24 22:12:36).
+It predates this 2026-12-26 commit and records VS Code/OpenCode activity asking for both the web model and Android model.
+The two earlier logs flagged for Chrome window titles (WhatsApp, Instagram) contained no secrets, emails, or phone numbers.
+
+---
+
 ## [aef319e] - 2026-12-26 15:26:00 IST
 
 - **Progression**: `0fe0cfd` --> `e652580` --> `aef319e`
