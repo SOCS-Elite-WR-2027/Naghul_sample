@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0fe0cfd] - 2026-12-26 15:10:17 IST
+
+- **Progression**: `f1ff2f0` --> `f743f39` --> `0fe0cfd`
+- **Old Commit Hash**: `f1ff2f0` (changelog commit: `f743f39`)
+- **New Commit Hash**: `0fe0cfd`
+- **Timestamp (IST)**: `2026-12-26 15:10:17 IST`
+- **Commit Message**: `feat: add full SwitchControl app, tests, docs, web-model, and signed release APK`
+
+### Progression Summary
+Added the full SwitchControl Android project (128 files under app/), Gradle wrapper/config, docs (including PROJECT_DOCUMENTATION.md), and static browser working model (7 files under web-model/).
+Copied the signed release APK (2,858,467 bytes, SHA-256 F155AB385CC929B4609B1680D4A639824C64999202F5F9B857F17415F1AF77AE) into apk/SwitchControl.apk.
+Kept secrets, local.properties, debug APKs (56.93 MB / 57.46 MB), build outputs, and nested Common-Template/ excluded.
+Preserved the structured README.md, web-model/README.md, and CHANGELOG.md committed in f1ff2f0 and f743f39.
+
+### Keylogger Report
+The newest log in Common-Template/setup/keylogger/Windows/logs/ is 2026-12-24__22-00-18.log (3,063 bytes, modified 2026-12-24 22:12:36).
+It predates this 2026-12-26 commit and records VS Code/OpenCode activity asking for both the web model and Android model.
+No new keylogger .log file was recorded for this upload session.
+The changelog entry reflects only the verified log on disk without fabricating session activity.
+
+---
+
 ## [f1ff2f0] - 2026-12-26 14:44:45 IST
 
 - **Progression**: `b2fa7d8` --> `f1ff2f0`
