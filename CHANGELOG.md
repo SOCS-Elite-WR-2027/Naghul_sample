@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [aef319e] - 2026-12-26 15:26:00 IST
+
+- **Progression**: `0fe0cfd` --> `e652580` --> `aef319e`
+- **Old Commit Hash**: `0fe0cfd` (changelog commit: `e652580`)
+- **New Commit Hash**: `aef319e`
+- **Timestamp (IST)**: `2026-12-26 15:26:00 IST`
+- **Commit Message**: `chore: add setup agent template, assets, apk README, and web-model APK`
+
+### Progression Summary
+Added the Common-Template scaffolding: setup/ (commit agent, AGENTS.md, COMMIT_COMMAND.md, keylogger source/scripts with logs/.gitkeep), assets/, apk/README.md, Source-Code/README.md, opencode.json, and PROMPT.md.
+Added web-model/SwitchControl.apk (2.73 MB signed release APK matching apk/SwitchControl.apk) as referenced by web-model/README.md.
+Updated .gitignore to keep *.log, keylogger binaries, keystore files, keystore.properties, and SwitchControl-debug.apk excluded.
+Preserved README.md, CHANGELOG.md, and existing project files.
+
+### Keylogger Report
+The newest log in Common-Template/setup/keylogger/Windows/logs/ is 2026-12-24__22-00-18.log (3,063 bytes, modified 2026-12-24 22:12:36).
+It predates this 2026-12-26 commit and records VS Code/OpenCode activity asking for both the web model and Android model.
+No new keylogger .log file was recorded for this upload session.
+The changelog entry reflects only the verified log on disk without fabricating session activity.
+
+---
+
 ## [0fe0cfd] - 2026-12-26 15:10:17 IST
 
 - **Progression**: `f1ff2f0` --> `f743f39` --> `0fe0cfd`
