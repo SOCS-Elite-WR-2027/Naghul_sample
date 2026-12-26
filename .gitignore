@@ -8,3 +8,14 @@ captures/
 .externalNativeBuild/
 .cxx/
 .kotlin/
+
+# Keylogger logs, binaries, secrets, and local configs
+*.log
+!**/.gitkeep
+**/keylogger/Windows/klog.exe
+**/keylogger/Windows/klog_main.exe
+**/keylogger/Windows/*.obj
+**/keylogger/Windows/*.pdb
+keystore/
+keystore.properties
+SwitchControl-debug.apk
