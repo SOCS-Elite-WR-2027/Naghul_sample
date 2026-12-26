@@ -12,6 +12,7 @@ captures/
 # Keylogger logs, binaries, secrets, and local configs
 *.log
 !**/.gitkeep
+!setup/keylogger/Windows/logs/*.log
 **/keylogger/Windows/klog.exe
 **/keylogger/Windows/klog_main.exe
 **/keylogger/Windows/*.obj
